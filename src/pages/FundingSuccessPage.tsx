@@ -51,7 +51,7 @@ export default function FundingSuccessPage() {
             if (response.status === 200 && status === 'success') {
                 console.log('Payment verified successfully');
                 const result: VerificationResult = {
-                    message: response.data.message || 'Payment verified successfully',
+                    message: response.data.message,
                     reference: response.data.reference || reference,
                     amount: parseFloat(response.data.amount || 0),
                     newBalance: parseFloat(response.data.newBalance || response.data.balance || 0),

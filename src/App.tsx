@@ -1,6 +1,3 @@
-import { useState } from 'react'
-// import reactLogo from './assets/react.svg'
-// import viteLogo from '/vite.svg'
 import { Routes, Route } from 'react-router-dom'
 import './App.css'
 import LoginPage from './pages/LoginPage';
@@ -18,7 +15,7 @@ function App() {
 
 
       <Routes>
-        <Route path="/login" element={<LoginPage />} />
+        <Route path="/" element={<LoginPage />} />
         <Route path="/signup" element={<SignupPage />} />
         < Route path="/otp" element={<OTPVerification />} />
         < Route path="/forgot-password" element={<ForgotPasswordPage />} />
